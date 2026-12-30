@@ -16,7 +16,16 @@ creating interactive problems and issues for the internet.
 ## discord presence
 
 <!-- LANYARD:START -->
-*Waiting for the first Lanyard update…*
+<p align="center"><img src="https://api.lanyard.rest/1440719086114967683.png" width="96" alt="Discord avatar" /></p>
+<p align="center"><strong>devilfromyourchamber</strong> · ○ offline</p>
+
+<p align="center">♫ not listening to Spotify right now</p>
+
+**ACTIVITY**
+
+- no active game or app detected
+
+<sub>Last updated: 2026-12-30 23:47 UTC</sub>
 <!-- LANYARD:END -->
 
 ---
