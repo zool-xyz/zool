@@ -7,27 +7,19 @@
 
 creating interactive problems and issues for the internet.
 
-[github](https://github.com/zool) · [discord](https://discord.com/users/1440719086114967683)
+<br/>
+
+[![Discord Presence](https://lanyard.cnrad.dev/api/1440719086114967683?theme=dark&bg=0D0D0F&borderRadius=16px&animated=true&showDisplayName=true&hideActivity=whenNotUsed)](https://discord.com/users/1440719086114967683)
+
+<br/>
+
 
 </div>
 
 ---
 
-## discord presence
+<div align="center">
 
-<!-- LANYARD:START -->
-<p align="center"><img src="https://api.lanyard.rest/1440719086114967683.png" width="96" alt="Discord avatar" /></p>
-<p align="center"><strong>devilfromyourchamber</strong> · ⛔ do not disturb</p>
+[GitHub](https://github.com/zool) · [Discord](https://discord.com/users/1440719086114967683)
 
-<p align="center">♫ not listening to Spotify right now</p>
-
-**ACTIVITY**
-
-- no active game or app detected
-
-<sub>Last updated: 2026-12-31 07:50 UTC</sub>
-<!-- LANYARD:END -->
-
----
-
-<sub>Presence powered by <a href="https://github.com/phineas/lanyard">Lanyard</a>. This section refreshes automatically about every 5 minutes.</sub>
+</div>
