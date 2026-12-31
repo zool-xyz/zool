@@ -17,7 +17,7 @@ creating interactive problems and issues for the internet.
 
 <!-- LANYARD:START -->
 <p align="center"><img src="https://api.lanyard.rest/1440719086114967683.png" width="96" alt="Discord avatar" /></p>
-<p align="center"><strong>devilfromyourchamber</strong> · ○ offline</p>
+<p align="center"><strong>devilfromyourchamber</strong> · ⛔ do not disturb</p>
 
 <p align="center">♫ not listening to Spotify right now</p>
 
@@ -25,7 +25,7 @@ creating interactive problems and issues for the internet.
 
 - no active game or app detected
 
-<sub>Last updated: 2026-12-31 06:36 UTC</sub>
+<sub>Last updated: 2026-12-31 07:50 UTC</sub>
 <!-- LANYARD:END -->
 
 ---
