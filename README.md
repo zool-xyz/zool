@@ -1,12 +1,11 @@
 <div align="center">
 
 <img src="./title.svg" alt="zool" />
+<div></div>
+<br>
 
-**waste of electricity · troll · occasional menace**
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=800&color=C9C1B4&center=true&vCenter=true&width=700&height=50&lines=%3E+waste+of+electricity;%3E+troll;%3E+occasional+menace;%3E+creating+problems+for+the+internet" alt="troll, occasional menace" />
-
-**creating interactive problems and issues for the internet.**
 
 <br/>
 
