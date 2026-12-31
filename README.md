@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="./title.svg" alt="zool" /></p>
+<p><img src="./resources/title.svg" alt="zool" /></p>
 
 <p><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2500&pause=800&color=C9C1B4&center=true&vCenter=true&width=420&height=30&lines=%3E+waste+of+electricity;%3E+troll;%3E+occasional+menace;%3E+creating+problems+for+the+internet" alt="troll, occasional menace" /></p>
 
