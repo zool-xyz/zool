@@ -19,9 +19,9 @@
  
 <img src="./quests.svg" alt="quest log" />
  
-- [x] create a bug
-- [x] create another bug while fixing it
-- [ ] fix literally anything
+- [x] wake up
+- [x] cause problems
+- [ ] fix sleep schedule
  
 <br/>
  
